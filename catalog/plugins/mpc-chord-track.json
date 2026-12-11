@@ -1,0 +1,17 @@
+{
+  "id": "mpc-chord-track",
+  "name": "MPC CHORD TRACK",
+  "author": "Pryonix",
+  "repo": "dnkkit/MPC-CHORD-TRACK",
+  "kind": "instrument",
+  "role": "midi",
+  "style": "arp-chord",
+  "tags": [
+    "chords",
+    "tempo-sync"
+  ],
+  "license": "LicenseRef-MPC-Chord-Track-Free-Distribution-1.0",
+  "source_available": true,
+  "summary": "MPC CHORD TRACK is a MIDI chord sequencer for standalone Akai MPC. Use the progression to play another instrument track or drive its arpeggiator.",
+  "screenshot": "https://raw.githubusercontent.com/dnkkit/MPC-CHORD-TRACK/9dd6896facc517d7965d1adbeac32e2e15ea8d0f/CHORDS.png"
+}
