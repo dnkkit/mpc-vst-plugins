@@ -1,0 +1,24 @@
+{
+  "id": "mpc-drum-track",
+  "name": "MPC DRUM TRACK",
+  "author": "Pryonix",
+  "repo": "dnkkit/MPC-DRUM-TRACK",
+  "kind": "instrument",
+  "role": "midi",
+  "style": "step-sequencer",
+  "tags": [
+    "drums",
+    "sequencer",
+    "grooves",
+    "rhythm",
+    "tempo-sync",
+    "drum-map"
+  ],
+  "license": "LicenseRef-MPC-Chord-Track-Free-Distribution-1.0",
+  "source_available": true,
+  "summary": "Gen 2, MPC OS 3.11. Saves collections and settings in User/Pryonix DRUM TRACK. GRID transfers use User/Pryonix DT Direct and require a manual copy of PryonixDTDirect. Match rhythms to a kick pattern, audition related fills and trim transitions while the loop plays. Use your own Drum track and set Monitor to Merge on the Plugin track.",
+  "screenshot": "https://raw.githubusercontent.com/dnkkit/MPC-DRUM-TRACK/f04617a3f5537c32d1792e9016f303b09306768c/RHYTHMS.png",
+  "asset_pattern": "MPC-DRUM-TRACK-*-mpc-aarch64.zip",
+  "homepage": "https://github.com/dnkkit/MPC-DRUM-TRACK",
+  "min_os": "3.10.1"
+}
